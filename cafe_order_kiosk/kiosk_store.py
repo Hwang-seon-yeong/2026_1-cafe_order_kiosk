@@ -5,7 +5,7 @@ from collections.abc import Iterable
 from cafe_order_kiosk.models import MenuItem, Order, OrderItem, OrderStatus, Payment
 from cafe_order_kiosk.utils import utc_now
 
-# [수정] 각 메뉴에 대한 상세 설명(description)이 포함된 메뉴 목록
+# [수정] 각 메뉴에 대한 상세 설명(description)이 포함된 메뉴 목록 추가
 DEFAULT_MENU: tuple[MenuItem, ...] = (
     MenuItem(id=1, name="Americano", price=3500, category="coffee", description="진한 에스프레소에 물을 더한 클래식 커피"),
     MenuItem(id=2, name="Latte", price=4000, category="coffee", description="고소한 우유와 에스프레소가 어우러진 부드러운 커피"),
